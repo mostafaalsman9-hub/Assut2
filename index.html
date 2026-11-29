@@ -196,7 +196,17 @@ body.light .location-strip span{color:#264b50}
 }
 .staff-photo,.location-photo,.university-logo img{display:block}
 
-    </style>
+    
+.info-card h4{display:flex;align-items:center;gap:10px}.info-card h4::before,.info-card h4::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(247,201,74,.55))}.info-card h4::before{background:linear-gradient(270deg,transparent,rgba(247,201,74,.55))}
+.map-link{display:inline-block;margin-top:4px;color:var(--landing-gold)!important;font-weight:700;font-size:14px!important}.map-link:hover{text-decoration:underline}
+.feat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1000px;margin:34px auto 0}
+.feat{padding:22px 16px;border:1px solid rgba(247,201,74,.35);border-radius:18px;background:linear-gradient(160deg,rgba(247,201,74,.1),rgba(4,19,33,.6));transition:transform .25s,border-color .25s,box-shadow .25s}
+.feat:hover{transform:translateY(-4px);border-color:var(--landing-gold);box-shadow:0 12px 30px rgba(247,201,74,.12)}
+.feat b{display:block;color:var(--landing-gold);font-size:19px;margin-bottom:6px}.feat span{display:block;color:var(--landing-muted);font-size:14px;line-height:1.7}
+.contact-note{font-size:15px!important;margin-top:6px}
+body.light .feat{background:linear-gradient(160deg,rgba(247,201,74,.18),#fff)}body.light .feat span{color:#47616a}
+@media(max-width:760px){.feat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feat{padding:16px 10px}.feat b{font-size:16px}.feat span{font-size:12px}}
+</style>
   </head>
   <body>
     <div id="landing-shell">
@@ -244,15 +254,15 @@ body.light .location-strip span{color:#264b50}
             <h2>مكتب التدريب الميداني</h2>
             <h3>بقسم المناهج وتدريس التربية الرياضية<br>كلية علوم الرياضة<br>جامعة أسيوط</h3>
             <div class="divider"></div>
-            <h4>مدير المكتب <span aria-hidden="true">♟</span></h4>
+            <h4>مدير المكتب</h4>
             <div class="person main-person person-photo"><img src="./img/p-aff3fc9a.jpg" alt="أ.د. بكر أنور" loading="lazy"><span>أ.د/ بكر أنور تهامي محمد</span></div>
-            <h4>أعضاء المكتب <span aria-hidden="true">♟♟</span></h4>
+            <h4>أعضاء المكتب</h4>
             <div class="person person-photo"><img src="./img/p-9257c0a4.jpg" alt="د. حسن صدقة" loading="lazy"><span>د/ حسن صدقة</span></div>
             <div class="person">د/ هشام عبدالحليم</div>
             <div class="person">د/ اسلام سالم</div>
             <div class="person">د/ مصطفى عبدالحفيظ</div>
             <div class="divider"></div>
-            <h4>رئيس القسم <span aria-hidden="true">♟</span></h4>
+            <h4>رئيس القسم</h4>
             <div class="person main-person person-photo"><img src="./img/p-a018c23b.jpg" alt="د. أيمن عبده" loading="lazy"><span>أ.د/ أيمن عبده محمد محمد</span></div>
           </aside>
         </div>
@@ -267,7 +277,7 @@ body.light .location-strip span{color:#264b50}
           <img src="./img/p-04afd4dd.jpg" alt="شعار جامعة أسيوط" loading="lazy">
           <div>
             <strong>مكان مكتب التدريب الميداني</strong>
-            <span>جامعة أسيوط – كلية علوم الرياضة، بجوار مكتب التدريب الميداني.</span>
+            <span>كلية علوم الرياضة – جامعة أسيوط.</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%D9%83%D9%84%D9%8A%D8%A9+%D8%B9%D9%84%D9%88%D9%85+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9+%D8%AC%D8%A7%D9%85%D8%B9%D8%A9+%D8%A3%D8%B3%D9%8A%D9%88%D8%B7" target="_blank" rel="noopener noreferrer">افتح الموقع على الخريطة ↗</a>
           </div>
         </div>
       </section>
@@ -275,15 +285,21 @@ body.light .location-strip span{color:#264b50}
       <section id="about" class="section reveal">
         <h2>عن المنصة</h2>
         <p>منصة متكاملة لمتابعة الحضور والدرجات والإشعارات لطلاب كلية علوم الرياضة بجامعة أسيوط، بتصميم سريع يعمل بسلاسة على الهاتف والتابلت والكمبيوتر.</p>
+        <div class="feat-grid">
+          <div class="feat"><b>الحضور</b><span>تسجيل ومتابعة حضور الطلاب لكل مجموعة</span></div>
+          <div class="feat"><b>الدرجات</b><span>سجل درجات واضح لكل مادة</span></div>
+          <div class="feat"><b>الإشعارات</b><span>تنبيهات من المكتب تصل داخل المنصة</span></div>
+          <div class="feat"><b>كل الأجهزة</b><span>يعمل على الهاتف والتابلت والكمبيوتر</span></div>
+        </div>
       </section>
       <section id="contact" class="section contact reveal">
         <h2>تواصل معنا</h2>
         <p>مكتب التدريب الميداني - كلية علوم الرياضة - جامعة أسيوط</p>
+        <p class="contact-note">للاستفسار عن الحضور أو الدرجات، تواصل مع مسؤول مجموعتك أو مع المكتب مباشرة.</p>
       </section>
       <footer>© <span id="year"></span> علوم الرياضة - جامعة أسيوط</footer>
     </div>
-    <div id="boot-splash"><i></i><span>جاري فتح المنصة...</span></div>
-    <div id="root" hidden></div>
+        <div id="root" hidden></div>
     <script type="module">
 (function () {
   'use strict';
